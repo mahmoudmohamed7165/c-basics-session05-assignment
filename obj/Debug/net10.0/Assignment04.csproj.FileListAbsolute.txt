@@ -1,0 +1,15 @@
+D:\COURSE\Course__Assignments\Assignment04\bin\Debug\net10.0\Assignment04.exe
+D:\COURSE\Course__Assignments\Assignment04\bin\Debug\net10.0\Assignment04.deps.json
+D:\COURSE\Course__Assignments\Assignment04\bin\Debug\net10.0\Assignment04.runtimeconfig.json
+D:\COURSE\Course__Assignments\Assignment04\bin\Debug\net10.0\Assignment04.dll
+D:\COURSE\Course__Assignments\Assignment04\bin\Debug\net10.0\Assignment04.pdb
+D:\COURSE\Course__Assignments\Assignment04\obj\Debug\net10.0\Assignment04.GeneratedMSBuildEditorConfig.editorconfig
+D:\COURSE\Course__Assignments\Assignment04\obj\Debug\net10.0\Assignment04.AssemblyInfoInputs.cache
+D:\COURSE\Course__Assignments\Assignment04\obj\Debug\net10.0\Assignment04.AssemblyInfo.cs
+D:\COURSE\Course__Assignments\Assignment04\obj\Debug\net10.0\Assignment04.csproj.CoreCompileInputs.cache
+D:\COURSE\Course__Assignments\Assignment04\obj\Debug\net10.0\Assignment04.dll
+D:\COURSE\Course__Assignments\Assignment04\obj\Debug\net10.0\refint\Assignment04.dll
+D:\COURSE\Course__Assignments\Assignment04\obj\Debug\net10.0\Assignment04.pdb
+D:\COURSE\Course__Assignments\Assignment04\obj\Debug\net10.0\Assignment04.genruntimeconfig.cache
+D:\COURSE\Course__Assignments\Assignment04\obj\Debug\net10.0\ref\Assignment04.dll
+D:\COURSE\Course__Assignments\Assignment04\obj\Debug\net10.0\Assignme.217C5A97.Up2Date
